@@ -5,4 +5,4 @@
 **2. Hluti**  
 [Vídjó af virkni](https://youtu.be/QZweN9qksRI)  
 ** 3. Hluti **  
-[Vídjó af virkni](https://youtu.be/o5C-B7ID5Bo) (Hann snýst stundum of langt og stundum of stutt en fer alveg rétt úr völundarhúsinu)  
+[Vídjó af virkni](https://youtu.be/o5C-B7ID5Bo) (Hann snýst stundum of langt og stundum of stutt, encoderarnir eru ekki alveg nákvæmir)  
