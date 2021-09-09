@@ -3,11 +3,15 @@
 **1. Hluti**  
 [Vídjó af virkni](https://youtu.be/aeWtYVkTGIM)  
 [Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni1A.png)  
-[Kóði]()
+[Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni1.md)  
 **2. Hluti**  
 [Vídjó af virkni](https://youtu.be/QZweN9qksRI)  
+[Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni2.drawio.png)  
+[Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni2.md)  
 **3. Hluti**  
 [Vídjó af virkni](https://youtu.be/o5C-B7ID5Bo) (Hann snýst stundum of langt og stundum of stutt, encoderarnir eru ekki alveg nákvæmir)  
+[Flæðirit]( https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni3.drawio.png)   
+[Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni3.md)  
 
 ### Verkefni 2  
 **1.Hluti**  
