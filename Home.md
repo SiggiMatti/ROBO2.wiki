@@ -19,4 +19,5 @@
 [Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni2/verkefni2B.md)  
 **2. Hluti**  
 [Vídjó af virkni](https://youtu.be/j0JStw5fIJA)  
+[Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni2/verkefni3.drawio.png)  
 [Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni2/verkefni2B.md)
