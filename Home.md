@@ -16,4 +16,7 @@
 ### Verkefni 2  
 **1.Hluti**  
 [Vídjó af virkni](https://youtu.be/gin02rnCODc)  
-**2. Hluti**
+[Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni2/verkefni2B.md)
+**2. Hluti**  
+[Vídjó af virkni](https://youtu.be/j0JStw5fIJA)  
+[Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni2/verkefni2B.md)
