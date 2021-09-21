@@ -28,3 +28,6 @@
 [Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni3/verk3.drawio.png)  
 
 ### Verkefni 4  
+[Kóði](https://github.com/SiggiMatti/ROBO2/tree/main/verkefni4)  
+[Vídjó af virkni](https://youtu.be/yV6-J2ZYIXo)  
+[Flæðirit]()  
