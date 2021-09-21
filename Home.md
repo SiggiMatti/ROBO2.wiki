@@ -25,3 +25,6 @@
 ### Verkefni 3  
 [Kóði](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni3/verkefni3.md)  
 [Vídjó af virkni](https://youtu.be/a2fZb6RggJY)
+[Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni3/verk3.drawio.png)  
+
+### Verkefni 4  
