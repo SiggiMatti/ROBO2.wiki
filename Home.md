@@ -1,5 +1,4 @@
 ### Verkefni 1  
-[Kóði og flæðirit af öllum verkefnum](https://github.com/SiggiMatti/ROBO2/tree/main/verkefni1)  
 **1. Hluti**  
 [Vídjó af virkni](https://youtu.be/aeWtYVkTGIM)  
 [Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni1/verkefni1A.png)  
