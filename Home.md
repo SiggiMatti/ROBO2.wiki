@@ -29,4 +29,4 @@
 ### Verkefni 4  
 [Kóði](https://github.com/SiggiMatti/ROBO2/tree/main/verkefni4)  
 [Vídjó af virkni](https://youtu.be/yV6-J2ZYIXo)  
-[Flæðirit]()  
+[Flæðirit](https://github.com/SiggiMatti/ROBO2/blob/main/verkefni4/verkefni4.drawio.png)  
